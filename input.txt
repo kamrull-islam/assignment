@@ -1,0 +1,25 @@
+I foo function
+I sortint function
+I swap function
+I main function
+I a int
+I b int
+I c int
+L swap
+L a
+L d
+P
+I d int
+L swap
+L a
+L d
+P
+L sort
+L d
+L c
+L b
+L foo
+L x
+I d float
+Q
+I swap function
